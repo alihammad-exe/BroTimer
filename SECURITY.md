@@ -2,13 +2,15 @@
 
 ## Supported Versions
 
-| Version       | Supported          |
-| ------------- | ------------------ |
-| 2.7           | :white_check_mark: |
-| < 2.7         | :x:                |
+| Version | Supported |
+| :--- | :--- |
+| 1.x (BroTimer) | :white_check_mark: |
 
 ## Reporting a Vulnerability
 
-Please report security vulnerabilities by email to [me@sepand.tech](mailto:me@sepand.tech "me@sepand.tech").
+If you discover a security issue or bug in **BroTimer**, please report it directly via GitHub:
 
-If the security vulnerability is accepted, a dedicated bugfix release will be issued as soon as possible (depending on the complexity of the fix).
+- Open a private security advisory or issue at: **https://github.com/alihammad-exe/BroTimer/issues**
+- Maintainer: **Ali Hammad** (`@alihammad-exe`)
+
+Please include steps to reproduce the issue. Confirmed fixes will be pushed directly to `main`.
